@@ -9,7 +9,11 @@ val keystorePath: String? = System.getenv("TUBEBETA_KEYSTORE_PATH")
 
 android {
     namespace = "com.mohameedhassan.tubebeta"
-    compileSdk = 36
+        compileSdk {
+        version = release(37) {
+            minorApiLevel = 2
+        }
+    }
 
     defaultConfig {
         applicationId = "com.mohameedhassan.tubebeta"
