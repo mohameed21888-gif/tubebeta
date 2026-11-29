@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- fuse shaft -->
+    <path
+        android:fillColor="#EE6A2C"
+        android:pathData="M48,32 L60,32 L60,52 L48,52 Z" />
+    <!-- arrow head -->
+    <path
+        android:fillColor="#EE6A2C"
+        android:pathData="M36,50 L72,50 L54,72 Z" />
+    <!-- spark at the top of the fuse -->
+    <path
+        android:fillColor="#F2A33A"
+        android:pathData="M54,22.5 m-4,0 a4,4 0 1,0 8,0 a4,4 0 1,0 -8,0" />
+    <!-- tray with a gap, like a fuse that has burned through -->
+    <path
+        android:fillColor="#F2A33A"
+        android:pathData="M33,78 L51,78 L51,83 L33,83 Z" />
+    <path
+        android:fillColor="#F2A33A"
+        android:pathData="M57,78 L75,78 L75,83 L57,83 Z" />
+</vector>

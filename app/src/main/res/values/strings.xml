@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Tube Beta</string>
+    <string name="home_tagline">Paste a link, pick a quality, and it downloads.</string>
+    <string name="home_build_note">Build check · version 0.1.0-beta</string>
+</resources>
